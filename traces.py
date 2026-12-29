@@ -19,7 +19,11 @@ if share:
 
     if not os.getenv("LANGSMITH_API_KEY"):
         sys.exit("Set LANGSMITH_API_KEY first.")
-    client = Client()
+    client = Client(
+        api_url=os.getenv("LANGSMITH_ENDPOINT", "https://aws.api.smith.langchain.com")
+    )
+    print("Checking LangSmith access at", client.api_url)
+    client.request_with_retries("GET", "/sessions", params={"limit": 1})
     tracer = LangChainTracer(project_name="repair-demo", client=client)
 
 
@@ -68,12 +72,14 @@ for fail in (False, True):
         client.flush()
         for attempt in range(6):
             try:
-                client.read_run(rid)
+                uploaded = client.read_run(rid)
                 break
-            except Exception:
-                if attempt == 5:
+            except Exception as exc:
+                if "403" in str(exc) or "401" in str(exc) or attempt == 5:
                     raise
                 time.sleep(2)
+        if bool(uploaded.error) != fail:
+            raise RuntimeError("Unexpected hosted trace status")
         links[label] = client.share_run(rid)
         print(label, links[label])
         Path("trace-links.json").write_text(json.dumps(links, indent=2))

@@ -96,7 +96,7 @@ Run tests in default offline mode. [test_demo.py](test_demo.py) also checks stan
 
 `python traces.py` records [success](success.json) and [failure](failure.json) locally with LangChain callbacks. The latter injects a timeout before the normal exception handler so the graph itself fails. `python demo.py --failure` reproduces the nonzero exit. An ordinary human referral is a successful policy decision.
 
-For hosted LangSmith links, set LANGSMITH_API_KEY privately and run `python traces.py --share`. This explicitly uploads and publicly shares two mock runs in repair-demo and writes trace-links.json. Verify the two links before submission. Local JSON is not a hosted trace. For private batch tracing set LANGSMITH_TRACING=true and LANGSMITH_PROJECT=repair-demo. Never commit keys.
+The sharing script defaults to AWS US. Set LANGSMITH_ENDPOINT to your regional API URL for other regions. For hosted LangSmith links, set LANGSMITH_API_KEY privately and run `python traces.py --share`. This explicitly uploads and publicly shares two mock runs in repair-demo and writes trace-links.json. Verify the two links before submission. Local JSON is not a hosted trace. For private batch tracing set LANGSMITH_TRACING=true and LANGSMITH_PROJECT=repair-demo. Never commit keys.
 
 ## Review guide
 
