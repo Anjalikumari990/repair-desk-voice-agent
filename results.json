@@ -1,0 +1,586 @@
+{
+  "run": "188431a8a905494d8f4dc466bebe1f3d",
+  "day": "2026-12-30",
+  "docs": [
+    {
+      "id": 1,
+      "key": "1",
+      "reply": "Washer leaking, near Park, 09-11",
+      "question": "What is the inspection fee?",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Washer leaking, near Park, 09-11",
+        "What is the inspection fee?",
+        "The inspection fee is INR 250.",
+        "Requested window available. Booked 09-11."
+      ],
+      "details": {
+        "problem": "Washer leaking",
+        "landmark": "Park",
+        "slot": "09-11",
+        "intent": "available",
+        "urgent": false
+      },
+      "action": "book",
+      "reason": "Requested window available. Booked 09-11.",
+      "assignment": [
+        1,
+        "09-11"
+      ],
+      "original": [
+        1,
+        "09-11"
+      ],
+      "suppressed": false,
+      "human": false
+    },
+    {
+      "id": 2,
+      "key": "1",
+      "reply": "फ्रिज ठंडा नहीं है, मंदिर के पास, 09-11",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "फ्रिज ठंडा नहीं है, मंदिर के पास, 09-11",
+        "Requested window available. Booked 09-11."
+      ],
+      "details": {
+        "problem": "फ्रिज ठंडा नहीं है",
+        "landmark": "मंदिर",
+        "slot": "09-11",
+        "intent": "available",
+        "urgent": false
+      },
+      "action": "book",
+      "reason": "Requested window available. Booked 09-11.",
+      "assignment": [
+        2,
+        "09-11"
+      ],
+      "original": [
+        2,
+        "09-11"
+      ],
+      "suppressed": false,
+      "human": false
+    },
+    {
+      "id": 3,
+      "key": "1",
+      "reply": "Fan making noise, near Bank, 09-11",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Fan making noise, near Bank, 09-11",
+        "Requested window available. Booked 09-11."
+      ],
+      "details": {
+        "problem": "Fan making noise",
+        "landmark": "Bank",
+        "slot": "09-11",
+        "intent": "available",
+        "urgent": false
+      },
+      "action": "book",
+      "reason": "Requested window available. Booked 09-11.",
+      "assignment": [
+        3,
+        "09-11"
+      ],
+      "original": [
+        3,
+        "09-11"
+      ],
+      "suppressed": false,
+      "human": false
+    },
+    {
+      "id": 4,
+      "key": "2",
+      "reply": "",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "2",
+        "Your visit is cancelled."
+      ],
+      "action": "cancel",
+      "reason": "Your visit is cancelled.",
+      "original": [
+        1,
+        "11-13"
+      ],
+      "human": false
+    },
+    {
+      "id": 5,
+      "key": "1",
+      "reply": "Washer leaking, near Gate B, 11-13",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Washer leaking, near Gate B, 11-13",
+        "Requested window available. Booked 11-13."
+      ],
+      "details": {
+        "problem": "Washer leaking",
+        "landmark": "Gate B",
+        "slot": "11-13",
+        "intent": "available",
+        "urgent": false
+      },
+      "action": "book",
+      "reason": "Requested window available. Booked 11-13.",
+      "assignment": [
+        2,
+        "11-13"
+      ],
+      "original": [
+        2,
+        "11-13"
+      ],
+      "suppressed": false,
+      "human": false
+    },
+    {
+      "id": 6,
+      "key": "3",
+      "reply": "AC not cooling, near Lake, 16-18",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let’s check another time.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "AC not cooling, near Lake, 16-18",
+        "Requested window available. Booked 16-18."
+      ],
+      "details": {
+        "problem": "AC not cooling",
+        "landmark": "Lake",
+        "slot": "16-18",
+        "intent": "available",
+        "urgent": false
+      },
+      "action": "book",
+      "reason": "Requested window available. Booked 16-18.",
+      "assignment": [
+        3,
+        "16-18"
+      ],
+      "original": [
+        3,
+        "11-13"
+      ],
+      "suppressed": false,
+      "human": false
+    },
+    {
+      "id": 7,
+      "key": "7",
+      "reply": "",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "7",
+        "Invalid key. A person will review.",
+        "[human queue]"
+      ],
+      "action": "human",
+      "reason": "Invalid key. A person will review.",
+      "original": [
+        1,
+        "14-16"
+      ],
+      "human": true
+    },
+    {
+      "id": 8,
+      "key": "",
+      "reply": "",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "[no answer]",
+        "No answer. Hold for review.",
+        "[human queue]"
+      ],
+      "action": "human",
+      "reason": "No answer. Hold for review.",
+      "original": [
+        2,
+        "14-16"
+      ],
+      "human": true
+    },
+    {
+      "id": 9,
+      "key": "1",
+      "reply": "Burning smell from fridge",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Burning smell from fridge",
+        "Possible hazard. Immediate human review required.",
+        "[human queue]"
+      ],
+      "details": {
+        "problem": "Burning smell from fridge",
+        "landmark": null,
+        "slot": null,
+        "intent": "available",
+        "urgent": true
+      },
+      "action": "urgent",
+      "reason": "Possible hazard. Immediate human review required.",
+      "original": [
+        3,
+        "14-16"
+      ],
+      "suppressed": false,
+      "human": true
+    },
+    {
+      "id": 10,
+      "key": "1",
+      "reply": "Fridge broken, near Library, 16-18",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Fridge broken, near Library, 16-18",
+        "Requested window available. Booked 16-18."
+      ],
+      "details": {
+        "problem": "Fridge broken",
+        "landmark": "Library",
+        "slot": "16-18",
+        "intent": "available",
+        "urgent": false
+      },
+      "action": "book",
+      "reason": "Requested window available. Booked 16-18.",
+      "assignment": [
+        1,
+        "16-18"
+      ],
+      "original": [
+        1,
+        "16-18"
+      ],
+      "suppressed": false,
+      "human": false
+    },
+    {
+      "id": 11,
+      "action": "standby",
+      "assignment": [
+        1,
+        "11-13"
+      ],
+      "human": false,
+      "reason": "First preconfirmed standby matching released window."
+    },
+    {
+      "id": 12,
+      "action": "standby",
+      "assignment": [
+        3,
+        "11-13"
+      ],
+      "human": false,
+      "reason": "First preconfirmed standby matching released window."
+    },
+    {
+      "id": 13,
+      "action": "wait",
+      "human": false,
+      "reason": "No released window matches."
+    },
+    {
+      "id": 14,
+      "action": "wait",
+      "human": false,
+      "reason": "No released window matches."
+    }
+  ],
+  "waiting": {
+    "11": "11-13",
+    "12": "11-13",
+    "13": "14-16",
+    "14": "09-11"
+  },
+  "schedule": [
+    [
+      1,
+      "09-11",
+      1
+    ],
+    [
+      1,
+      "11-13",
+      11
+    ],
+    [
+      1,
+      "16-18",
+      10
+    ],
+    [
+      2,
+      "09-11",
+      2
+    ],
+    [
+      2,
+      "11-13",
+      5
+    ],
+    [
+      3,
+      "09-11",
+      3
+    ],
+    [
+      3,
+      "11-13",
+      12
+    ],
+    [
+      3,
+      "16-18",
+      6
+    ]
+  ],
+  "cases": [
+    {
+      "id": 4,
+      "key": "7",
+      "reply": "",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "7",
+        "Invalid key. A person will review.",
+        "[human queue]"
+      ],
+      "action": "human",
+      "reason": "Invalid key. A person will review.",
+      "original": [
+        1,
+        "11-13"
+      ],
+      "human": true
+    },
+    {
+      "id": 4,
+      "key": "",
+      "reply": "",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "[no answer]",
+        "No answer. Hold for review.",
+        "[human queue]"
+      ],
+      "action": "human",
+      "reason": "No answer. Hold for review.",
+      "original": [
+        1,
+        "11-13"
+      ],
+      "human": true
+    },
+    {
+      "id": 4,
+      "key": "1",
+      "reply": "Actually, I will not be home",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Actually, I will not be home",
+        "Customer will be away. Arrange another date.",
+        "[human queue]"
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "unavailable",
+        "urgent": false
+      },
+      "action": "unavailable",
+      "reason": "Customer will be away. Arrange another date.",
+      "original": [
+        1,
+        "11-13"
+      ],
+      "suppressed": false,
+      "human": true
+    },
+    {
+      "id": 4,
+      "key": "1",
+      "reply": "Come sometime after lunch, maybe",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Come sometime after lunch, maybe",
+        "Time uncertain. Please clarify with staff.",
+        "[human queue]"
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "unclear",
+        "urgent": false
+      },
+      "action": "unclear",
+      "reason": "Time uncertain. Please clarify with staff.",
+      "original": [
+        1,
+        "11-13"
+      ],
+      "suppressed": false,
+      "human": true
+    },
+    {
+      "id": 4,
+      "key": "3",
+      "reply": "Washer leaking, near Park, 09-11",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "3",
+        "Let’s check another time.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Washer leaking, near Park, 09-11",
+        "Requested window full. Staff will offer alternatives.",
+        "[human queue]"
+      ],
+      "details": {
+        "problem": "Washer leaking",
+        "landmark": "Park",
+        "slot": "09-11",
+        "intent": "available",
+        "urgent": false
+      },
+      "action": "human",
+      "reason": "Requested window full. Staff will offer alternatives.",
+      "original": [
+        1,
+        "11-13"
+      ],
+      "suppressed": false,
+      "human": true
+    },
+    {
+      "id": 4,
+      "key": "1",
+      "reply": "Burning smell from appliance",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Burning smell from appliance",
+        "Possible hazard. Immediate human review required.",
+        "[human queue]"
+      ],
+      "details": {
+        "problem": "Burning smell from appliance",
+        "landmark": null,
+        "slot": null,
+        "intent": "available",
+        "urgent": true
+      },
+      "action": "urgent",
+      "reason": "Possible hazard. Immediate human review required.",
+      "original": [
+        1,
+        "11-13"
+      ],
+      "suppressed": false,
+      "human": true
+    },
+    {
+      "id": 4,
+      "key": "1",
+      "reply": "Washer leaking, near Park, 09-11",
+      "question": "How much will the repair cost?",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Washer leaking, near Park, 09-11",
+        "How much will the repair cost?",
+        "I don’t know that answer. A person will follow up.",
+        "[human queue]"
+      ],
+      "action": "human",
+      "reason": "I don’t know that answer. A person will follow up.",
+      "original": [
+        1,
+        "11-13"
+      ],
+      "suppressed": false,
+      "human": true
+    },
+    {
+      "id": 4,
+      "key": "1",
+      "reply": "Do not call me again",
+      "question": "",
+      "chat": [
+        "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+        "1",
+        "Thank you for confirming.",
+        "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+        "Do not call me again",
+        "We will stop calling.",
+        "[human queue]"
+      ],
+      "details": {
+        "problem": null,
+        "landmark": null,
+        "slot": null,
+        "intent": "opt_out",
+        "urgent": false
+      },
+      "action": "opt_out",
+      "reason": "We will stop calling.",
+      "original": [
+        1,
+        "11-13"
+      ],
+      "suppressed": true,
+      "human": true
+    }
+  ]
+}

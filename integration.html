@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><meta charset="utf-8">
+<title>Repair Desk | Booking integration</title>
+<style>
+@page{size:A4;margin:15mm}*{box-sizing:border-box}body{font:15px/1.45 Helvetica,Arial;color:#122b40;max-width:760px;margin:36px auto;padding:0 18px}header{color:#007464;font:bold 12px monospace;letter-spacing:1.7px;border-top:5px solid;padding-top:16px}h1{font-size:32px;margin:9px 0}h2{font-size:18px;margin:20px 0 6px}p{margin:6px 0 12px}code{font-size:13px;color:#046154}section{display:grid;grid-template-columns:1fr 1fr;gap:24px}aside{background:#edf6f4;padding:16px;font:14px/1.8 monospace;border-left:4px solid #007464}footer{border-top:1px solid #9abdbb;padding-top:10px;font-size:13px} @media print{body{margin:0;padding:0;font-size:10pt}h1{font-size:23pt}}@media screen and (max-width:600px){section{display:block}}
+</style>
+<header>REPAIR DESK &nbsp; / &nbsp; PROPOSED INTEGRATION &nbsp; / &nbsp; 01</header>
+<h1>From booking to dispatch</h1>
+<p>The booking platform owns capacity and customer consent. The agent proposes changes. Only a committed reservation reaches the technician.</p>
+<aside>
+Booking API → confirmation job → phone provider<br>
+Provider webhooks → durable inbox → LangGraph worker<br>
+Worker → FAQ + detail extraction → schedule API or staff queue<br>
+PostgreSQL outbox → MongoDB audit log + dispatch notifications
+</aside>
+<section><article>
+<h2>1 &nbsp; Load tomorrow’s visits</h2>
+<p><code>GET /visits?date=YYYY-MM-DD</code> returns visit ID, version, time zone, customer reference and current assignment. Fetch <code>/availability</code> and <code>/waitlist</code> for the same service area. Check consent and suppression before every dial.</p>
+<h2>2 &nbsp; Collect events</h2>
+<p><code>POST /calls</code> starts a consented call with an idempotency key per attempt. Signed <code>POST /hooks/voice</code> events carry event ID, call ID, sequence, status, digits or transcript. Verify signature and freshness, persist once, then return 202. Ignore stale events.</p>
+<h2>3 &nbsp; Escalate safely</h2>
+<p><code>POST /cases</code> includes visit ID, priority, reason and transcript reference. Page staff immediately for hazards. Hold uncertain visits. An opt-out updates <code>PATCH /customers/{id}</code> and stops pending dials. Staff resolve through a versioned visit update.</p>
+</article><article>
+<h2>4 &nbsp; Commit a reservation</h2>
+<p><code>PATCH /visits/{id}</code> sends the requested slot, technician, expected version and request ID. Lock the booking, check availability and write the new reservation and outbox event in one transaction. On cancellation, offer the vacancy to the first eligible standby customer.</p>
+<h2>5 &nbsp; Store the evidence</h2>
+<p>PostgreSQL holds customers, visits, technicians, responses, waiting, schedule, inbox and outbox. Enforce one row per technician, date and fixed window across the business. MongoDB stores redacted transcripts, typed details and decisions by visit and attempt. Limit access and expire transcripts.</p>
+<h2>6 &nbsp; Recover from failure</h2>
+<p>On 409, refresh capacity and ask before changing the window. Retry timeouts and 5xx with backoff and the same request ID, then move to staff after three attempts. Replay unacknowledged outbox events on MongoDB failure. A model error or missing FAQ answer creates a case.</p>
+</article></section>
+<footer>Reconcile dispatches against committed bookings before release. Monitor duplicate events, unresolved urgent cases, queue age and failed writes.</footer></html>

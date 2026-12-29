@@ -1,0 +1,108 @@
+{
+  "name": "Repair success",
+  "start": "2026-12-29 08:49:29.491918+00:00",
+  "end": "2026-12-29 08:49:29.495969+00:00",
+  "error": null,
+  "children": [
+    {
+      "name": "call",
+      "start": "2026-12-29 08:49:29.492698+00:00",
+      "end": "2026-12-29 08:49:29.493512+00:00",
+      "error": null,
+      "children": [
+        {
+          "name": "RunnableCallable",
+          "start": "2026-12-29 08:49:29.493351+00:00",
+          "end": "2026-12-29 08:49:29.493493+00:00",
+          "error": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "detail",
+      "start": "2026-12-29 08:49:29.493666+00:00",
+      "end": "2026-12-29 08:49:29.495405+00:00",
+      "error": null,
+      "children": [
+        {
+          "name": "RunnableSequence",
+          "start": "2026-12-29 08:49:29.493848+00:00",
+          "end": "2026-12-29 08:49:29.495377+00:00",
+          "error": null,
+          "children": [
+            {
+              "name": "ChatPromptTemplate",
+              "start": "2026-12-29 08:49:29.494214+00:00",
+              "end": "2026-12-29 08:49:29.494442+00:00",
+              "error": null,
+              "children": []
+            },
+            {
+              "name": "rules",
+              "start": "2026-12-29 08:49:29.494481+00:00",
+              "end": "2026-12-29 08:49:29.495017+00:00",
+              "error": null,
+              "children": []
+            },
+            {
+              "name": "PydanticOutputParser",
+              "start": "2026-12-29 08:49:29.495077+00:00",
+              "end": "2026-12-29 08:49:29.495368+00:00",
+              "error": null,
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "decide",
+      "start": "2026-12-29 08:49:29.495568+00:00",
+      "end": "2026-12-29 08:49:29.495897+00:00",
+      "error": null,
+      "children": [
+        {
+          "name": "RunnableCallable",
+          "start": "2026-12-29 08:49:29.495753+00:00",
+          "end": "2026-12-29 08:49:29.495888+00:00",
+          "error": null,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "output": {
+    "id": 1,
+    "key": "1",
+    "reply": "Washer leaking, near Park, 09-11",
+    "question": "",
+    "chat": [
+      "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "1",
+      "Thank you for confirming.",
+      "What is the appliance problem, nearby landmark and preferred slot tomorrow? / समस्या, नज़दीकी जगह और समय बताएं। 09-11, 11-13, 14-16, 16-18",
+      "Washer leaking, near Park, 09-11"
+    ],
+    "details": {
+      "problem": "Washer leaking",
+      "landmark": "Park",
+      "slot": "09-11",
+      "intent": "available",
+      "urgent": false
+    },
+    "action": "book",
+    "reason": "Requested window available. Booked 09-11.",
+    "occupied": [],
+    "assignment": [
+      1,
+      "09-11"
+    ],
+    "original": [
+      1,
+      "09-11"
+    ],
+    "fail": false,
+    "suppressed": false
+  }
+}

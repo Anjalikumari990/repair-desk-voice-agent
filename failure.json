@@ -1,0 +1,31 @@
+{
+  "name": "Repair failure",
+  "start": "2026-12-29 08:49:29.496266+00:00",
+  "end": "2026-12-29 08:49:29.499403+00:00",
+  "error": "TimeoutError('Simulated extraction timeout for trace exercise')Traceback (most recent call last):",
+  "children": [
+    {
+      "name": "call",
+      "start": "2026-12-29 08:49:29.496634+00:00",
+      "end": "2026-12-29 08:49:29.496954+00:00",
+      "error": null,
+      "children": [
+        {
+          "name": "RunnableCallable",
+          "start": "2026-12-29 08:49:29.496811+00:00",
+          "end": "2026-12-29 08:49:29.496943+00:00",
+          "error": null,
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "detail",
+      "start": "2026-12-29 08:49:29.497038+00:00",
+      "end": "2026-12-29 08:49:29.497953+00:00",
+      "error": "TimeoutError('Simulated extraction timeout for trace exercise')Traceback (most recent call last):",
+      "children": []
+    }
+  ],
+  "output": null
+}

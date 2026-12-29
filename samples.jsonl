@@ -1,0 +1,10 @@
+{"input": "Washer leaking, near Park, 09-11", "output": {"problem": "Washer leaking", "landmark": "Park", "slot": "09-11", "intent": "available", "urgent": false}}
+{"input": "फ्रिज ठंडा नहीं है, मंदिर के पास, 09-11", "output": {"problem": "फ्रिज ठंडा नहीं है", "landmark": "मंदिर", "slot": "09-11", "intent": "available", "urgent": false}}
+{"input": "AC not cooling, near Lake, 16-18", "output": {"problem": "AC not cooling", "landmark": "Lake", "slot": "16-18", "intent": "available", "urgent": false}}
+{"input": "मशीन खराब है, स्कूल के पास, 11-13", "output": {"problem": "मशीन खराब है", "landmark": "स्कूल", "slot": "11-13", "intent": "available", "urgent": false}}
+{"input": "Fan making noise, near Bank, 14-16", "output": {"problem": "Fan making noise", "landmark": "Bank", "slot": "14-16", "intent": "available", "urgent": false}}
+{"input": "फ्रिज से पानी लीक है, बाजार के पास, 16-18", "output": {"problem": "फ्रिज से पानी लीक है", "landmark": "बाजार", "slot": "16-18", "intent": "available", "urgent": false}}
+{"input": "Burning smell from oven", "output": {"problem": "Burning smell from oven", "landmark": null, "slot": null, "intent": "available", "urgent": true}}
+{"input": "मैं घर पर नहीं हूँ", "output": {"problem": null, "landmark": null, "slot": null, "intent": "unavailable", "urgent": false}}
+{"input": "Do not call me again", "output": {"problem": null, "landmark": null, "slot": null, "intent": "opt_out", "urgent": false}}
+{"input": "Come sometime after lunch, maybe", "output": {"problem": null, "landmark": null, "slot": null, "intent": "unclear", "urgent": false}}
