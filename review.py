@@ -6,7 +6,7 @@ from pathlib import Path
 import psycopg
 from pymongo import MongoClient
 
-d = json.load(open("results.json"))
+d = json.loads(Path("results.json").read_text())
 r = d["run"]
 mode = sys.argv[1]
 if mode == "cases":
