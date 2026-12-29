@@ -101,3 +101,20 @@ For hosted LangSmith links, set LANGSMITH_API_KEY privately and run `python trac
 ## Review guide
 
 Start with the transcript for visit 1, then follow visit 6 moving from 11-13 to 16-18. Show the released capacity, SQL constraint and MongoDB queue. Compare the unknown quote with a known fee. Explain the difference between an injected failure and a deliberate handoff. Finish with the integration page and the limits of offline extraction.
+
+## Reproduce the terminal video
+
+The captioned video replays captured terminal output with edited timing. It uses offline extraction. Run the two interactive calls first, then use the database setup above and run the following commands from the same shell. The review helper reads results.json for the latest run ID. Running the offline batch again will replace that ID, so run the database batch immediately before these queries.
+
+```sh
+python demo.py --db > run.log && grep Duplicate run.log
+python review.py roster
+cat schedule.sql
+python review.py schedule
+grep UNIQUE schema.sql
+python review.py document
+grep 'calls.find(' review.py
+python review.py queue
+python review.py cases
+python -m unittest -v
+```
