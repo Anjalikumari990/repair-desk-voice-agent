@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RepairDesk · Dispatch</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="bar"><strong><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#c6f485"/><path d="M8 16v5m5-10v14m5-19v24m5-17v10m5-8v6" fill="none" stroke="#19283e" stroke-width="3" stroke-linecap="round"/></svg>RepairDesk</strong><span class="version">V2</span><span id="engine"></span><button id="reset">↺ &nbsp;Reset demo</button></div></header>
+<main>
+<div class="intro"><div><small>DISPATCH / TOMORROW</small><h1 id="date">Visit schedule</h1></div><div id="stats"></div></div>
+<div class="layout">
+<section><article><div class="head"><h2>Technician calendar</h2><button id="export">↓ &nbsp;CSV</button></div>
+<div class="scroll"><div id="calendar"></div></div>
+<div class="legend"><span>● &nbsp;Confirmed</span><span>● &nbsp;From waitlist</span><span>● &nbsp;Review</span><span>● &nbsp;Urgent</span></div></article>
+<article><div class="head"><h2>Dispatch queue</h2><select id="filter" aria-label="Queue filter"><option value="human">Needs review</option><option value="wait">Waiting list</option><option value="all">All customers</option></select></div><div id="queue"></div></article>
+</section>
+<article id="panel"><div class="head"><h2>Call simulator</h2><select id="language" aria-label="Speech language"><option value="en-IN">English</option><option value="hi-IN">हिन्दी</option></select></div>
+<label for="customer">Customer</label><select id="customer"></select>
+<div class="row"><label>Customer response</label><button id="speak">▷ Play prompt</button></div>
+<div id="choices"><button data-key="1">1 Confirm</button><button data-key="2">2 Cancel</button><button data-key="3">3 Move</button><button data-key="">No answer</button><button data-key="7">7</button></div>
+<div id="fields">
+<div class="row"><label for="reply">Problem &amp; landmark</label><button id="mic">● Dictate</button></div>
+<textarea id="reply" maxlength="440" rows="2" placeholder="AC not cooling, near City Park"></textarea>
+<div class="row"><label for="slot">Preferred window</label><select id="slot"></select></div>
+<input id="question" aria-label="Optional question" maxlength="220" placeholder="Optional question about fees or service">
+</div>
+<p class="note">Mock data only. Dictation may send audio to your browser’s speech provider. Review the transcript before running.</p>
+<label><input type="checkbox" style="width:auto;margin:0 5px 12px 0" id="voice">Speak the result</label><button id="run">Run call &nbsp; →</button><div role="status" id="notice"></div>
+<div id="result"><div class="row"><h3>Agent decisions</h3><button id="read">▷ Read reply</button></div><div id="flow"></div><div id="steps"></div><details><summary>View structured JSON</summary><pre id="json"></pre></details></div>
+</article></div>
+<footer>RepairDesk &nbsp; / &nbsp; Demo changes stay in this tab. No phone calls are placed. &nbsp; <a href="https://github.com/Anjalikumari990/repair-desk-voice-agent">Source on GitHub ↗</a></footer>
+</main>
+<script src="app.js"></script>
+</html>

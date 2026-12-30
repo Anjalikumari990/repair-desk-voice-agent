@@ -56,7 +56,7 @@ def run(i, call, occupied, **opts):
         reply=call[1],
         question=call[2] if len(call) > 2 else "",
         occupied=occupied,
-        original=[(i - 1) % 3 + 1, SLOTS[(i - 1) // 3]],
+        original=opts.pop("original", [(i - 1) % 3 + 1, SLOTS[(i - 1) // 3]]),
         **opts,
     )
     doc = graph.invoke(state, config={"run_name": f"Repair visit {i}"})

@@ -4,6 +4,17 @@ Ten mock appliance visits, three technicians and four standby customers. Text in
 
 **Verified run** • Six original visits scheduled, two standby replacements, three held for staff, one cancellation. See [database output](database-run.txt), [all transcripts and eight test scenarios](results.json), [training examples](samples.jsonl) and [one-page integration design](integration.html). Open the HTML locally or print at A4.
 
+## Version 2 · Interactive dashboard
+
+[Try the dashboard](https://anjalikumari990.github.io/repair-desk-voice-agent/) · [44-second walkthrough](https://anjalikumari990.github.io/repair-desk-voice-agent/walkthrough.mp4) · [Original three-minute demo](https://anjalikumari990.github.io/repair-desk-voice-agent/original.mp4)
+
+Select Asha, cancel and run the call to see Pia take the released slot. Reset, select Dev, choose Move and pick 16:00. Click any visit to inspect the recorded response and decision path. Export CSV downloads confirmed visits only. Refresh or reset to start again.
+
+- **Hosted demo** starts with a snapshot exported from Python. It uses browser rules for new calls. No account, server-side model or database is connected to the hosted page.
+- **Local dashboard** runs the Python graph on each call. After installation below, run `python dashboard.py` and visit http://127.0.0.1:8765. Use `USE_LLM=1 python dashboard.py` with OPENAI_API_KEY set privately for optional LangChain model calls. The browser holds the working schedule in memory. Use `python dashboard.py --export` to regenerate the original mock data.
+- **Voice** uses browser speech recognition and speech synthesis. Use a supported browser with microphone permission, choose English or Hindi, and select Dictate. Say “AC not cooling near City Park” or “फ्रिज ठंडा नहीं है, मंदिर के पास”. Check the transcript and choose an explicit time window. Spoken prompts use the selected language and result summaries are in English. Audio may be processed by the browser vendor. Use only mock data. Type if speech services are unavailable.
+- **Decision view** shows the route after each response, with extracted fields and reasons. It is a summary, not a streaming trace. The CLI still handles database persistence. The original submission is available at [ec10179](https://github.com/Anjalikumari990/repair-desk-voice-agent/tree/ec10179).
+
 ## Run locally
 
 From the repository root with Python 3.12 and a POSIX shell:
